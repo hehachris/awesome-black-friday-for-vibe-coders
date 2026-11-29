@@ -259,6 +259,10 @@ No code required. Promotion ends Dec 6.
 
   > ~~$99~~ $69.30 Pro license, one-time for 3 devices, code `APXY2026`
 
+- <picture><img src="https://www.google.com/s2/favicons?domain=proweblook.com&sz=64" width="16" height="16" alt=""></picture> [ProWebLook](https://proweblook.com/black-friday) - Developer verification & data API suite (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) with a 19-tool Remote MCP server for AI agents.
+
+  > 30% off all never-expiring credit packs & plans (up to 44% off Annual), code `BFCM2026`, ends Dec 16
+
 ### Testing and Security
 
 - <picture><img src="https://www.google.com/s2/favicons?domain=vibeappscanner.com&sz=64" width="16" height="16" alt=""></picture> [Vibe App Scanner](https://vibeappscanner.com/black-friday) - Security scanner for live apps and source code.
