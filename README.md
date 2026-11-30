@@ -277,6 +277,11 @@ No code required. Promotion ends Dec 6.
 
   > ~~$9~~ $2 one-time lifetime (78% off), or ~~$29~~ $5 3-in-1 Developer Suite (83% off), no code needed, ends Dec 2
 
+
+- <picture><img src="https://www.google.com/s2/favicons?domain=hol.org&sz=64" width="16" height="16" alt=""></picture> [HOL Guard](https://hol.org/guard) - Firewall for any AI agent. It checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials.
+
+  > 30% off with code `PROTECT-YOUR-AGENT`, no end date published
+
 ## Ship
 
 ### Hosting and Domains
