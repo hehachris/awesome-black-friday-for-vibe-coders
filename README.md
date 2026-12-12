@@ -91,6 +91,10 @@ No code required. Promotion ends Dec 6.
 
   > ~~$19.99~~ $9.99 lifetime license, code `YATTABF`, ends Dec 7
 
+- <picture><img src="https://www.google.com/s2/favicons?domain=www.taskade.com&sz=64" width="16" height="16" alt=""></picture> [Taskade](https://www.taskade.com/pricing) - Workspace where Taskade EVE runs agents and automations, and Taskade Genesis turns one prompt into a hosted app.
+
+  > ~~$120~~ $84 Pro first year on a yearly plan, code `CYBER`, new subscribers only, ends Dec 31
+
 - <picture><img src="https://www.google.com/s2/favicons?domain=devintern.com&sz=64" width="16" height="16" alt=""></picture> [DevIntern](https://devintern.com/pricing/) - Self-hosted worker that turns tickets into pull requests with your coding agent.
 
   > 40% off the first invoice, code `BLACKFRIDAY26`, ends Dec 1
